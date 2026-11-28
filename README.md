@@ -9,7 +9,7 @@
 
 ## Руководство пользователя
 
-https://oddromancc.github.io/ocappdocs/
+https://oddromancc.github.io/ocapp-docs/
 
 ## Инструкция по установке
 
